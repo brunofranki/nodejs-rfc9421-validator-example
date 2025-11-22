@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "e": "AQAB",
+      "use": "sig",
+      "kid": "webhook",
+      "alg": "RS256",
+      "n": "7VCvntdY-0XCkbOCG8Ij9LhIWnh4ruuK5CjnSyc3NoIMQipUrK5G1AX5Q6szzFoNspkApmjjjfjljd188uevjGH-euMDs0A__PMNhLhKtJIbC75yJxncsC97BL9HJua72NeNf0s8evunHgtVN7_U0jrtdwtBDggUa5w81IWK3Ljel2v4_MAaDv5STTuDV1WcYmuYDdY3rMd9HuCA-OobKSm6J1ntHfgdoE51tbjhyZNpwCNT020EBbucsLAT3mfrb-gt5pckdGfS5HY1NZeNMMciRqAYsXhdPvDznJiAcvbZPoRDtYYHZullfEfqurW9raZvlGwz-rQD0G16TuqFgQ"
+    }
+  ]
+}
